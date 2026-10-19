@@ -34,7 +34,7 @@ I build and ship production mobile apps for fintech, healthcare, transportation,
 - **[google/json_serializable](https://github.com/google/json_serializable.dart)** (18M+ downloads a month with built_value): reported, through differential testing, that int fields silently truncate (1.9 becomes 1) and saturate out-of-range values ([#1591](https://github.com/google/json_serializable.dart/issues/1591)). My documentation fix was merged ([#1592](https://github.com/google/json_serializable.dart/pull/1592)).
 - **[google/built_value](https://github.com/google/built_value.dart)**: reported that a missing required list silently becomes empty ([#1404](https://github.com/google/built_value.dart/issues/1404)). The maintainer confirmed it was undocumented and documented it upstream ([dart-lang/build#5178](https://github.com/dart-lang/build/pull/5178)).
 - **[Kotlin/kotlinx.serialization](https://github.com/Kotlin/kotlinx.serialization)**: reported, with a standalone reproducer, that strict JSON parsing accepts raw control characters the standard forbids ([#3276](https://github.com/Kotlin/kotlinx.serialization/issues/3276)).
-- **[intercom_flutter](https://github.com/deepak786/intercom_flutter)** (200K+ monthly downloads): fixed an iOS startup crash by upgrading the native Intercom SDK, shipped in v9.0.4 ([#431](https://github.com/deepak786/intercom_flutter/pull/431)).
+- **[intercom_flutter](https://github.com/deepak786/intercom_flutter)** (320K+ monthly downloads): fixed an iOS startup crash by upgrading the native Intercom SDK, shipped in v9.0.4 ([#431](https://github.com/deepak786/intercom_flutter/pull/431)).
 
 ## Research
 
@@ -42,9 +42,9 @@ Three sole-authored papers on LLM-guided software testing, all under review. Cod
 
 | Paper | Key result | Links |
 |---|---|---|
-| *Coverage-Free Fuzzing: LLM-Guided Refinement of Grammar-Based Test Generators* · FORGE 2027 | Raised valid test inputs for the cJSON parser (13K+ GitHub stars) from 58% to 97% without code instrumentation | [Preprint](https://doi.org/10.5281/zenodo.22556342) · [Code](https://github.com/ziyadmansy/agentic-grammar-fuzzing) |
-| *Beyond Sanitizers: LLM-Guided Refinement for Differential JSON Deserialization Testing in Dart* · AST 2027 | Caught silent data errors in 5.7% of 43,336 checks across four Dart JSON libraries, leading to documentation updates in Google's json_serializable and built_value | [Preprint](https://doi.org/10.5281/zenodo.22555794) · [Code](https://github.com/ziyadmansy/agentic-fuzzing-dart-json) |
-| *Where Does an LLM Fuzzer's Domain Knowledge Come From?* · ICST 2027 | In a pre-registered study of 8 JSON libraries in Dart and Kotlin (83,500 inputs), human-written domain knowledge raised inputs exposing library disagreements from 1.5% to 30.9% | [Preprint](https://doi.org/10.5281/zenodo.23002933) · [Code](https://github.com/ziyadmansy/knowledge-sources-fuzzing) |
+| *Coverage-Free Fuzzing: LLM-Guided Refinement of Grammar-Based Test Generators* · FORGE 2027 | LLM-written generators raised valid test inputs for the cJSON parser (13K+ GitHub stars) from 58% to 97% without code instrumentation; a pre-registered control showed the LLM, not the feedback, drove the gain | [Preprint](https://doi.org/10.5281/zenodo.22556342) · [Code](https://github.com/ziyadmansy/agentic-grammar-fuzzing) |
+| *Beyond Sanitizers: LLM-Guided Refinement for Differential JSON Deserialization Testing in Dart* · AST 2027 | Two of four Dart JSON libraries silently capped out-of-range integers in 649 of 11,449 accepted decodes each (5.7%), leading to documentation updates in Google's json_serializable and built_value | [Preprint](https://doi.org/10.5281/zenodo.22555794) · [Code](https://github.com/ziyadmansy/agentic-fuzzing-dart-json) |
+| *Where Does an LLM Fuzzer's Domain Knowledge Come From?* · ICST 2027 | In a pre-registered study of 8 JSON decoders in Dart and Kotlin (83,500 inputs), human-written domain knowledge raised inputs exposing library disagreements from 1.5% to 30.9% | [Preprint](https://doi.org/10.5281/zenodo.23002933) · [Code](https://github.com/ziyadmansy/knowledge-sources-fuzzing) |
 
 ## Tech
 
