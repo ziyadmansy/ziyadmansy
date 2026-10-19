@@ -42,7 +42,7 @@ Three sole-authored papers on LLM-guided software testing, all under review. Cod
 
 | Paper | Key result | Links |
 |---|---|---|
-| *Coverage-Free Fuzzing: LLM-Guided Refinement of Grammar-Based Test Generators* · FORGE 2027 | LLM-written generators raised valid test inputs for the cJSON parser (13K+ GitHub stars) from 58% to 97% without code instrumentation; a pre-registered control showed the LLM, not the feedback, drove the gain | [Preprint](https://doi.org/10.5281/zenodo.22556342) · [Code](https://github.com/ziyadmansy/agentic-grammar-fuzzing) |
+| *Coverage-Free Fuzzing: LLM-Guided Refinement of Grammar-Based Test Generators* · FORGE 2027 | LLM-written generators raised valid test inputs for the cJSON parser (13K+ GitHub stars) from 58% to 97% without code instrumentation | [Preprint](https://doi.org/10.5281/zenodo.22556342) · [Code](https://github.com/ziyadmansy/agentic-grammar-fuzzing) |
 | *Beyond Sanitizers: LLM-Guided Refinement for Differential JSON Deserialization Testing in Dart* · AST 2027 | Two of four Dart JSON libraries silently capped out-of-range integers in 649 of 11,449 accepted decodes each (5.7%), leading to documentation updates in Google's json_serializable and built_value | [Preprint](https://doi.org/10.5281/zenodo.22555794) · [Code](https://github.com/ziyadmansy/agentic-fuzzing-dart-json) |
 | *Where Does an LLM Fuzzer's Domain Knowledge Come From?* · ICST 2027 | In a pre-registered study of 8 JSON decoders in Dart and Kotlin (83,500 inputs), human-written domain knowledge raised inputs exposing library disagreements from 1.5% to 30.9% | [Preprint](https://doi.org/10.5281/zenodo.23002933) · [Code](https://github.com/ziyadmansy/knowledge-sources-fuzzing) |
 
