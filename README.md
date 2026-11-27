@@ -9,7 +9,8 @@ Cairo, Egypt · Open to relocation
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Q9Q3LB8AAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-3499-3828)
 [![Website](https://img.shields.io/badge/Website-2B2D31?style=flat&logo=githubpages&logoColor=white)](https://ziyadmansy.github.io)
-[![Google Play](https://img.shields.io/badge/Mansy_Studio-3DDC84?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=6637516697625901674)
+[![Mansy Studio](https://img.shields.io/badge/mansystudio.com-121734?style=flat&logo=googlechrome&logoColor=FFD400)](https://mansystudio.com)
+[![Google Play](https://img.shields.io/badge/Google_Play-3DDC84?style=flat&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=6637516697625901674)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/14139092/ziyad-mansy)
 
 I've spent **5+ years** shipping Flutter, iOS and Android apps for US, UK, Saudi and UAE clients in fintech, healthcare, transportation, HR and real estate, with **200K+ downloads**. I led 3 senior engineers on a SAMA-licensed BNPL platform with **zero production security incidents**. I now build HIPAA-compliant apps that handle **thousands of trips a day** in the US.
@@ -26,7 +27,7 @@ I also research how to find silent bugs automatically. My LLM-guided fuzzing wor
 
 - **Senior Mobile Software Engineer at [Naveera Tech](https://apps.apple.com/us/app/naveera-driver/id6769880111)** (remote, US): Driver and Client apps of a fleet-operations platform.
 - **Independent researcher** in LLM-guided software testing: 3 sole-authored papers under review at ICST, AST and FORGE 2027.
-- **[Mansy Studio](https://play.google.com/store/apps/dev?id=6637516697625901674)**: my own app studio, publishing kids' games and the Z Academy exam-prep apps.
+- **[Mansy Studio](https://mansystudio.com)**: my own app studio at [mansystudio.com](https://mansystudio.com). It publishes [Z Academy](https://mansystudio.com/z-academy/) licensing-exam prep (7,400+ explained questions, 36 exams), the [Homelings](https://mansystudio.com/homelings/) kids' puzzle game and [Piety of Hearts](https://mansystudio.com/piety-of-hearts/).
 
 ## Experience
 
@@ -56,7 +57,7 @@ I also research how to find silent bugs automatically. My LLM-guided fuzzing wor
 
 **[Assas IT Solutions](https://play.google.com/store/apps/details?id=com.tahara.tahara_app)** · Senior Mobile Software Engineer · Remote (Saudi Arabia) · Jan – Dec 2022
 - **Led and mentored junior Flutter developers** to stabilize Tahara, a women's-health app, and take it to production, coordinating with outsourcing partner Inovola to meet milestones.
-- Built core features including menstrual-cycle tracking and a weekly pregnancy calendar. The app reached **#1 in Health & Fitness** on the Saudi App Store with **100K+ downloads**.
+- Built core features including menstrual-cycle tracking and a weekly pregnancy calendar. The app reached **[#1 in Health & Fitness and #12 overall](https://www.similarweb.com/app/apple/6446452995/#ranking)** on the Saudi App Store (Oct 2026) with **100K+ downloads**.
 
 <sub>Flutter · BLoC · Firebase · Adjust · unit and widget testing</sub> · [iOS](https://apps.apple.com/sa/app/tahara-%D8%B7%D9%87%D8%A7%D8%B1%D8%A9/id6446452995) · [Android](https://play.google.com/store/apps/details?id=com.tahara.tahara_app)
 
@@ -72,12 +73,16 @@ I also research how to find silent bugs automatically. My LLM-guided fuzzing wor
 
 ## Mansy Studio: my own apps
 
-I've published **9 apps** on [Google Play](https://play.google.com/store/apps/dev?id=6637516697625901674) as the sole developer.
+My own app studio at **[mansystudio.com](https://mansystudio.com)**, where every app has its own website, guides, privacy policy and terms. I've published **9 apps** on [Google Play](https://play.google.com/store/apps/dev?id=6637516697625901674) as the sole developer, from design to release.
 
-- **Z Academy** exam prep for [dentists](https://play.google.com/store/apps/details?id=com.ziyadmansy.dentalexams), [pharmacists](https://play.google.com/store/apps/details?id=com.ziyadmansy.pharmacyexams) and [nurses](https://play.google.com/store/apps/details?id=com.ziyadmansy.nursingexams): **6,000+ questions** on **5 shared Flutter packages**, with encrypted content, Play Integrity checks, screen-capture blocking and GitHub Actions/Fastlane CI/CD.
-- **[Homelings](https://play.google.com/store/apps/details?id=com.ziyadmansy.homelings):** an offline kids' puzzle game in 6 languages.
-- **[Piety of Hearts](https://play.google.com/store/apps/details?id=com.ziyadmansy.pietyofHearts):** a prayer and Quran app in 9 languages (Flutter, 1K+ downloads, 4.9★).
-- **Four native Android apps** in Java and Kotlin.
+- **[Z Academy](https://mansystudio.com/z-academy/)** · licensing-exam prep for dentists, pharmacists and nurses: **7,400+ questions** with every option explained, for **36 licensing exams** in the Gulf and Egypt (DHA, DOH, MOHAP, SDLE, SPLE, SNLE, QCHP, OMSB, NHRA, Kuwait, Egypt and six midwife exams), with timed mock exams in each exam's real format and a study plan that counts down to the exam date.
+  - Dental Exam Prep: 1,500+ questions, 7 exams · Pharmacy Exam Prep: 3,000+ questions, 8 exams · Nursing Exam Prep: 2,900+ questions, 21 exams
+  - One app per profession on **5 shared Flutter packages** (exam engine, design system, services, screen protection, the full exam app), so a new app is a profile plus its content. Encrypted question packs, Firebase App Check with Play Integrity, screen-capture blocking, and a GitHub Actions/Fastlane pipeline that promotes the exact tested build to production.
+  - Google Play: [Dental](https://play.google.com/store/apps/details?id=com.ziyadmansy.dentalexams) · [Pharmacy](https://play.google.com/store/apps/details?id=com.ziyadmansy.pharmacyexams) · [Nursing](https://play.google.com/store/apps/details?id=com.ziyadmansy.nursingexams)
+- **[Homelings](https://mansystudio.com/homelings/)** · a calm road-building puzzle for ages 3–8: unlimited levels on three islands, including Train Island and Number Roads (sums for ages 6–8). No ads, no server and no personal data, fully offline, in 6 languages with right-to-left Arabic. A solver in a pure Dart package proves every level can be solved before it ships. [Google Play](https://play.google.com/store/apps/details?id=com.ziyadmansy.homelings)
+- **[Piety of Hearts](https://mansystudio.com/piety-of-hearts/)** · prayer times with adhan alerts, azkar, Qibla, tasbih and the Quran, with home-screen widgets and offline use, in 9 languages (1K+ downloads, 4.9★). [Google Play](https://play.google.com/store/apps/details?id=com.ziyadmansy.pietyofHearts)
+- **[Flying Bird](https://play.google.com/store/apps/details?id=com.ziyadmansy.flappy_bird)** · a calm, ad-free one-tap game (5.0★).
+- **Earlier:** native Android apps in Java and Kotlin.
 
 ## Open source
 
