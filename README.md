@@ -17,7 +17,7 @@ I've spent **5+ years** shipping Flutter, iOS and Android apps for US, UK, Saudi
 
 I also research how to find silent bugs automatically. My LLM-guided fuzzing work uncovered silent data loss in two Google Dart libraries with **18M+ downloads a month**, and both now document the behavior.
 
-| 5+ years | 200K+ downloads | 3 papers under review | 9 self-published apps |
+| 5+ years | 200K+ downloads | 3 papers under review | 10+ apps of my own |
 |:---:|:---:|:---:|:---:|
 | shipping production mobile apps | across client apps | ICST · AST · FORGE 2027 | as Mansy Studio |
 
@@ -73,7 +73,7 @@ I also research how to find silent bugs automatically. My LLM-guided fuzzing wor
 
 ## Mansy Studio: my own apps
 
-My own app studio at **[mansystudio.com](https://mansystudio.com)**, where every app has its own website, guides, privacy policy and terms. I've published **9 apps** on [Google Play](https://play.google.com/store/apps/dev?id=6637516697625901674) as the sole developer, from design to release.
+My own app studio at **[mansystudio.com](https://mansystudio.com)**, where every app has its own website, guides, privacy policy and terms. I've published **10+ apps of my own** on [Google Play](https://play.google.com/store/apps/dev?id=6637516697625901674) as the sole developer, from design to release, besides the apps I built for the companies I worked for.
 
 - **[Z Academy](https://mansystudio.com/z-academy/)** · licensing-exam prep for dentists, pharmacists and nurses: **7,400+ questions** with every option explained, for **36 licensing exams** in the Gulf and Egypt (DHA, DOH, MOHAP, SDLE, SPLE, SNLE, QCHP, OMSB, NHRA, Kuwait, Egypt and six midwife exams), with timed mock exams in each exam's real format and a study plan that counts down to the exam date.
   - Dental Exam Prep: 1,500+ questions, 7 exams · Pharmacy Exam Prep: 3,000+ questions, 8 exams · Nursing Exam Prep: 2,900+ questions, 21 exams
